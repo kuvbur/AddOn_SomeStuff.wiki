@@ -16,7 +16,7 @@
 
 * `Sync_from{IFC:PROPERTY_NAME}` - copies the value of the IFC property
 
-* `Sync_to{id}' - copies the property value to the element ID
+* `Sync_to{id}` - copies the property value to the element ID
 
 * _v1.6_ `Sync_to{PARAMETER NAME}` - copies the property value to the GDL parameter of the element
 
