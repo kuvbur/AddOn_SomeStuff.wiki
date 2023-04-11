@@ -32,7 +32,7 @@ Handles the following types - Window, Door, Wall, Beam, Column, Object, Zone
 
 * `Sync_from{Coord:symb_pos_ex}`, `Sync_from{Coord:symb_pos_ey}` - coordinates of the end of the element
 
-* `Sync_from{Coord:north_dir}' - the angle between the element and the north of the project
+* `Sync_from{Coord:north_dir}` - the angle between the element and the north of the project
 
 * `Sync_from{Coord:symb_rotangle}`
 
