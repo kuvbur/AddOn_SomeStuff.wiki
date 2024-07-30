@@ -111,6 +111,8 @@ There are two ways to disable coordinate tracking - by disabling synchronization
 
 ### Processing the composition of structures
 
+[Example video](https://www.youtube.com/watch?v=4k18thw7Gso)
+
 * `Sync_from{Material:Layers; " PATTERN_LINE "}`
 
 * _v1.6_ `Sync_from{Material:Layers,NUMBER_THE PEN; " PATTERN_LINE "}` - to extract information about the composition of the multilayer profile at the intersection with the line with the specified pen number. The order of the layers is determined by the location of the circle.
