@@ -9,15 +9,47 @@
 
 
 Код для вставки в объект (пример, выводит QR код в интерактивный каталог в случае, если в ПМВ включен показ маркеров окон и дверей):
+```
+!!!!Для отрисовки в 3д добавить в объект текстовый параметр macro_qr_txt и код:
+!!!---------------------------------------------
+!!!-----------Основной скрипт (в начало)--------
+!!!---------------------------------------------
+!if strlen(macro_qr_ifc_property_name)<1 then macro_qr_ifc_property_name = "QRCode"
+!
+!if strlen(macro_qr_ifc_property_name)>0 then
+!	DIM parNamesArray[]
+!	n = APPLICATION_QUERY ("OwnCustomParameters", "GetParameterNames(IFC.Folder)", parNamesArray)
+!	ifc_id = ""
+!	for i=1 to vardim1(parNamesArray) step 3
+!		if parNamesArray[i+1]=macro_qr_ifc_property_name then
+!			ifc_id = parNamesArray[i]
+!			i=vardim1(parNamesArray)
+!		endif
+!	next i
+!	if strlen(ifc_id)>0 then
+!		ifc_id = "GetParameter("+ifc_id+")"
+!		n = APPLICATION_QUERY ("OwnCustomParameters", ifc_id , parValue)
+!		macro_qr_txt = parValue
+!	endif
+!endif
+!if strlen(macro_qr_txt)>0 then parameters macro_qr_txt=macro_qr_txt
+!!!---------------------------------------------
+!!!-----------3д скрипт (в начало)--------
+!!!---------------------------------------------
+!show=0 : n = REQUEST ("window_show_dim", "", show)
+!if show and GLOB_PREVIEW_MODE=2 and GLOB_SCRIPT_TYPE=3 then
+!	CALL "macro_qrcode" parameters macro_qr_txt = macro_qr_txt, macro_qr_A = 1, is_show3d=1
+!	end
+!endif
 
-> show=0 : n = REQUEST ("window_show_dim", "", show)
->
-> if show and GLOB_PREVIEW_MODE=2 then
->
-> 	CALL "macro_qrcode" parameters all
->
-> 	end
->
-> endif
-
+!!!!Для отрисовки в 2д добавить код, дополнительные параметры можно не создавать
+!!!---------------------------------------------
+!!!-----------2д скрипт (в начало)--------
+!!!---------------------------------------------
+!show=0 : n = REQUEST ("window_show_dim", "", show)
+!if show and GLOB_PREVIEW_MODE=2 then
+!	CALL "macro_qrcode" parameters all, is_show3d=1
+!	end
+!endif
+```
 
