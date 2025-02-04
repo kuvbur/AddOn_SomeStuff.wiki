@@ -1,3 +1,5 @@
+[Видео с примером от Александра Пушкарёва](https://youtu.be/Uo_6s2QSULU?si=g8V7Hm4CZpV_lURu) [Rutube](https://rutube.ru/video/8e3f6bc59758fbac144e7c57c035695e/?r=wd)
+
 Аддон осуществляет подготовку данных для отрисовки QR кода отдельным [макросом](https://github.com/kuvbur/gdl_macro/blob/master/gdl/macro_qrcode.gsm). Вызов данного макроса можно добавить в 2д или 3д скрипты своих библиотечных элементов, либо воспользоваться готовыми объектом и выносной надписью [из этой библиотеки](https://github.com/kuvbur/gdl_bibl/tree/master/kuvbur_QRCode).
 
 Для перевода значения свойства в QR код необходимо создать свойство с типом данных Строка, в описании указать `Sync_from{QRCode:Property:ИМЯ_СВОЙСТВА}`.
