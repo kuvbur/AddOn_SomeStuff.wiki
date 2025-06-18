@@ -24,6 +24,3 @@ It is necessary to go through the points and check if everything is being done.
 3. The flag property has the value TRUE
 4. Check the syntax of the description of the property to which the parameter value is copied (the property in the description of which Sync_from is specified). The brackets must be curly. You can copy the description by substituting the desired parameter.
 5. If tracking is disabled (the Track button is not active), the addon is launched manually. You need to select the items and click Synchronize selected.
-
-### Does the addon work with materials? Is it possible to add a formula to a material property?
-At the moment, the addon can only extract the composition of the structure (including the thickness of the layer), the volume and area of the components (materials) of the structures are not available for it.
