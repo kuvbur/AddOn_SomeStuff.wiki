@@ -17,6 +17,8 @@ The addon solves several highly specialized tasks.
 8. Copying IFC properties to regular properties.
 9. Writing and reading project data to the element properties.
 
+[Commands](https://github.com/kuvbur/AddOn_SomeStuff/wiki/Addon-command) 
+
 ### The addon is installed, but nothing works. What to do?
 It is necessary to go through the points and check if everything is being done.
 1. The item is classified.
