@@ -162,7 +162,7 @@ For custom material properties, add `{@property:buildingmaterialproperties}` to 
 
 ## MEP Element Information *(v1.77+)*
 Processes pipes, ducts, transitions, bends, routes. 
-
+[Example АС25](https://github.com/kuvbur/AddOn_SomeStuff/blob/master/wiki/files/MEP_28.pln)
 | Command | Description |
 |---------|----------|
 | `Sync_from{MEP:reference set name}` | Main diameter table name |
