@@ -1,3 +1,4 @@
+# Synchronization
 ## Synchronization Control Flags
 
 The flag property is a property whose description specifies Sync_flag. 
@@ -127,7 +128,7 @@ Disable check by:
 
 * `Sync_to{Info:PROPERTY_NAME}` - Writes property value to custom project info property. Works only during full or selected elements sync.
 
-### Morph Line Processing *(v1.6+)*
+## Morph Line Processing *(v1.6+)*
 
 | Command | Description |
 |---------|----------|
@@ -151,15 +152,15 @@ For custom material properties, add `{@property:buildingmaterialproperties}` to 
 | `Sync_from{Material:Layers,all; "TEMPLATE"}` | Output all layers (auto thickness) *(v1.77+)* |
 | `Sync_from{Material:Layers,unic; "TEMPLATE"}` | Output unique layers (merge identical) *(v1.77+)* |
 
-### Layer Change *(v1.72+)*
+## Layer Change *(v1.72+)*
 
 * `Sync_to{Attribute:Layer}` - Searches by full layer name (with extension)
 
-### Element Information *(v1.77+)*
+## Element Information *(v1.77+)*
 
 * `Sync_from{Element:Material overridden}` - Checks if material override is enabled
 
-### MEP Element Information *(v1.77+)*
+## MEP Element Information *(v1.77+)*
 Processes pipes, ducts, transitions, bends, routes. 
 
 | Command | Description |
@@ -177,13 +178,6 @@ Processes pipes, ducts, transitions, bends, routes.
 | `Sync_from{MEP:system}` | System name |
 | `Sync_from{MEP:routing length}` | Containing route segment length |
 
-### Element Classification *(v1.72+)*
-[Documentation](https://github.com/kuvbur/AddOn_SomeStuff/wiki/%D0%90%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%84%D0%B8%D1%86%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%8D%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%B2,-%D0%B2%D1%8B%D0%B2%D0%BE%D0%B4-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%B8-%D0%BE-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B5)
-
-* Add `some_stuff_class` to class description to enable classification
-* `Sync_to{Class:CLASSIFICATION_NAME}` - Assigns class (searches by class ID)
-* `Sync_from{Class:CLASSIFICATION_NAME; FullName}` - Outputs full class name
-
 ## [Hierarchical Structure Sync](https://github.com/kuvbur/AddOn_SomeStuff/wiki/%D0%A1%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F-%D1%81%D0%B2%D0%BE%D0%B9%D1%81%D1%82%D0%B2-%D1%8D%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82%D0%B0-%D1%81%D0%BE-%D1%81%D0%B2%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%B0%D0%BC%D0%B8-%D0%B4%D1%80%D1%83%D0%B3%D0%B8%D1%85-%D1%8D%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%B2)
 
 Uses `_sub` suffix (e.g., `Sync_from_sub{Property:GROUP/PROPERTY}`) for:  
@@ -195,9 +189,7 @@ Works same as single-element sync but for nested elements.
 
 * `Sync_reset` - Resets property everywhere (placed elements, favorites, layouts). Sync disabled while `Sync_reset` is in description. *Not working in AC27*
 
-## [Dimension Rounding](https://github.com/kuvbur/AddOn_SomeStuff/wiki/%D0%A4%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B8-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B-%D1%81-%D1%80%D0%B0%D0%B7%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8)
-
-## [Renumbering](https://github.com/kuvbur/AddOn_SomeStuff/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%BD%D1%83%D0%BC%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D1%8D%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%B2)
+# [Renumbering](https://github.com/kuvbur/AddOn_SomeStuff/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%BD%D1%83%D0%BC%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D1%8D%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%B2)
 
 *(v1.74+)* If only one element selected: processes all visible layer elements with available numbering rules.  
 Auto-syncs selected elements after renumbering.
@@ -212,7 +204,7 @@ Auto-syncs selected elements after renumbering.
 * `Renum{criteria_property_name}`
 * `Renum{criteria_property_name; grouping_property_name}`
 
-## Summation
+# Summation
 Sums property values for elements with same criteria property.  
 Numbers are summed, text: unique values joined (default separator: semicolon).  
 No flag required. Auto-sync after summation.  
@@ -225,6 +217,11 @@ No flag required. Auto-sync after summation.
 ![Summation example](https://github.com/kuvbur/AddOn_SomeStuff/blob/master/wiki/sum.PNG)  
 ![Summation example 2](https://github.com/kuvbur/AddOn_SomeStuff/blob/master/wiki/sum_2.PNG)
 
+## Element Classification *(v1.72+)*
+
+* Add `some_stuff_class` to class description to enable classification
+* `Sync_to{Class:CLASSIFICATION_NAME}` - Assigns class (searches by class ID)
+* `Sync_from{Class:CLASSIFICATION_NAME; FullName}` - Outputs full class name
 ### Enabling Classification for Unclassified Elements
 Automatic class assignment for unclassified elements  
 
@@ -259,3 +256,42 @@ Create a property with description:
 ## Usage Examples  
 - [Youtube demonstration video](https://youtu.be/xTOY58xC4Tg)  
 - [Rutube demonstration video](https://rutube.ru/video/87890fab67db3b1c2d2d7067a37e0475)
+
+
+# Dimension Rounding
+
+**Due to a bug in Archicad, dimensions attached to profile columns or openings are NOT processed!**
+
+All linear, reserved, visible, and unlocked dimensions on the current view that match the rules specified in the `Addon_Dimensions` project info field are processed. Write rules with separator ;  
+
+![dim_rule.PNG](https://github.com/kuvbur/AddOn_SomeStuff/blob/master/wiki/dim_rule.PNG)  
+
+Checking and processing of all dimensions on the current view occurs:  
+* When opening any view (switching active window)  
+* When changing stories  
+* Any action with tracked elements (when "Track" is enabled in add-on menu)  
+* When running the `Synchronize All` command  
+
+Possible values:  
+* `"LAYER" - ROUNDING_MM, MODIFIED_TEXT_PEN, CONTENT_CHANGE_FLAG`  
+* `"LAYER" - ROUNDING_MM, MODIFIED_TEXT_PEN, <FORMULA>`  
+* `"LAYER" - ROUNDING_MM, MODIFIED_TEXT_PEN, CONTENT_CHANGE_FLAG, <FORMULA>`  
+* `DIMENSION_PEN - ROUNDING_MM, MODIFIED_TEXT_PEN, CONTENT_CHANGE_FLAG`  
+* `DIMENSION_PEN - ROUNDING_MM, MODIFIED_TEXT_PEN, <FORMULA>`  
+* `DIMENSION_PEN - ROUNDING_MM, MODIFIED_TEXT_PEN, CONTENT_CHANGE_FLAG, <FORMULA>`  
+
+`DIMENSION_PEN` refers to the dimension line's pen  
+
+![dim_pen.PNG](https://github.com/kuvbur/AddOn_SomeStuff/blob/master/wiki/dim_pen.PNG)  
+
+Rounding is performed upwards. _v1.77_ For classic rounding, add `ClassicRound` at the end of the rule, e.g. `".КЖ" - 5, 20, 0, ClassicRound`  
+
+When specifying a layer name, the system checks if the rule's text fragment is contained in the layer name. All dimensions not divisible by the specified value change their color to "MODIFIED_TEXT_PEN". If the content change flag is 0, text replacement isn't performed - only the pen changes.  
+
+Example: `".КЖ" - 5, 20, 0` will highlight (but not modify) all dimensions not divisible by 5mm on layers containing ".КЖ" in red (pen 20).  
+
+Formulas may use property values associated with dimension elements.  
+
+_v1.72_ To hide wall thicknesses, add `DeleteWall` to the rule  
+_v1.72_ To reset dimension chain values to measured values, add `ResetText` to the rule. Only resets values, pen remains unchanged.  
+_v1.76_ To highlight overridden dimensions, add `CheckCustom` to the rule  
