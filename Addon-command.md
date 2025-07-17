@@ -224,3 +224,38 @@ No flag required. Auto-sync after summation.
 * `Sum{Property:GROUP/SUM_PROPERTY; Property:GROUP/CRITERIA_PROPERTY; min}` - Min value *(v1.72+)*  
 ![Summation example](https://github.com/kuvbur/AddOn_SomeStuff/blob/master/wiki/sum.PNG)  
 ![Summation example 2](https://github.com/kuvbur/AddOn_SomeStuff/blob/master/wiki/sum_2.PNG)
+
+### Enabling Classification for Unclassified Elements
+Automatic class assignment for unclassified elements  
+
+Add the value to the class description: `some_stuff_class`  
+*Configuration example:*  
+![image](https://github.com/user-attachments/assets/b87efbe3-094c-4f9a-895d-57a7bf38cc2b)
+
+### Changing Class Based on Property Value
+Dynamic element class update when linked property changes  
+
+1. Create a text property  
+2. In the property description specify:  
+   `Sync_to{Class:CLASSIFICATION_NAME}`  
+   *(Class search is performed by its ID)*  
+3. Add your formula to the property that will output the class ID
+
+*Configuration example:*  
+![image](https://github.com/user-attachments/assets/2e1c08cb-1b36-4a4a-8cae-1f6a6da39f69)
+
+### Displaying Class Information
+Create a property with description:  
+`Sync_from{Class:CLASSIFICATION_NAME; FullName}`  
+- Outputs element's full class name  
+
+## Disabling Classification Processing
+**Options:**  
+- Using main processing flag:  
+  Property `Sync_flag` (completely disables element processing)  
+- Creating specialized flag:  
+  Property with description `Sync_class_flag` (disables only classification processing)  
+
+## Usage Examples  
+- [Youtube demonstration video](https://youtu.be/xTOY58xC4Tg)  
+- [Rutube demonstration video](https://rutube.ru/video/87890fab67db3b1c2d2d7067a37e0475)
