@@ -2,7 +2,7 @@
 
 1. In the [Releases](https://github.com/kuvbur/AddOn_SomeStuff/releases) section, download the latest version of the add-on for your Archicad version with the suffix WIN.  
 2. If Archicad is running, close it.  
-3. Copy the downloaded file to the Archicad Add-Ons folder (for example, _C:\Program Files\GRAPHISOFT\ARCHICAD 24\ARCHICAD Extensions\Add-Ons_).  
+3. Copy the downloaded file to the Archicad Add-Ons folder (for example, _C:\Program Files\GRAPHISOFT\ARCHICAD 24\Add-Ons_).  
 4. Launch Archicad.  
 
 # MAC
