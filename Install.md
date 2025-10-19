@@ -28,9 +28,9 @@ Example:
 
 # Adding add-on commands to the menu / Command Palette
 
-1. Open the [translate:Параметры->Окружающая среда] (Options -> Environment) menu.  
-2. Go to the [translate:Меню или Табло команд] (Menu or Command Palette) section.  
+1. Open the Options -> Work Environment menu.  
+2. Go to the Menus or Toolbars section.  
 3. On the right side of the window, create a new menu or command palette or open an existing one.  
-4. On the left side, select [translate:Все команды по теме] (All commands by category), then go to Extensions -> SomeStuff.  
+4. On the left side, select All commands by theme, then go to Add-Ons -> SomeStuff.  
 5. Add the desired commands.  
 <img width="953" height="1018" alt="изображение" src="https://github.com/user-attachments/assets/994696fa-8b3c-48fa-af74-5f2bf9a52629" />
