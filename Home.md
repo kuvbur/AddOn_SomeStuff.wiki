@@ -4,7 +4,6 @@ Welcome to the AddOn_SomeStuff wiki!
 ![Пример 1](https://github.com/kuvbur/AddOn_SomeStuff/blob/master/wiki/all.PNG)
 ![Пример 2](https://github.com/kuvbur/AddOn_SomeStuff/blob/master/wiki/all_ENG.PNG)
 
-
 ### Why this addon?
 The addon solves several highly specialized tasks. 
 1. Combining the world of properties and GDL parameters. By standard means, it is impossible to output the value of the GDL object parameters to properties, as well as use the property value in the GDL code.
