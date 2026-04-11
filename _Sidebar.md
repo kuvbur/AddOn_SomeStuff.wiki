@@ -1,4 +1,4 @@
-# **[Русский](#-установка)** · [English](#-installation)
+# **[Русский](#установка)** · [English](#installation)
 
 ## [Установка](https://github.com/kuvbur/AddOn_SomeStuff/wiki/Install-ru)
 > ### [WIN](https://github.com/kuvbur/AddOn_SomeStuff/wiki/Install-ru)
