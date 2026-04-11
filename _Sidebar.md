@@ -1,5 +1,5 @@
 ## **🇷🇺 [Русский](#-русский) · 🇬🇧 [English](#-english)**
-
+## 🇷🇺 Русский
 ## [Установка](https://github.com/kuvbur/AddOn_SomeStuff/wiki/Install-ru)
 > ### [WIN](https://github.com/kuvbur/AddOn_SomeStuff/wiki/Install-ru)
 > ### [MAC](https://github.com/kuvbur/AddOn_SomeStuff/wiki/Install-ru)
@@ -36,7 +36,7 @@
 [⬆ Наверх](#addon-somestuff) · [🇬🇧 Switch to English](#-english)
 
 ---
-
+## 🇬🇧 English
 ## [Installation](https://github.com/kuvbur/AddOn_SomeStuff/wiki/Install-en)
 > ### [WIN](https://github.com/kuvbur/AddOn_SomeStuff/wiki/Install-en)
 > ### [MAC](https://github.com/kuvbur/AddOn_SomeStuff/wiki/Install-en)
