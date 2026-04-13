@@ -20,14 +20,14 @@ The add-on solves specialized automation tasks in Archicad: synchronization of p
 
 Bidirectional data exchange between Archicad properties and GDL parameters of library elements.
 
-### [Synchronizing GDL Parameters and Properties](https://github.com/kuvbur/AddOn_SomeStuff/wiki/GDLParameter2Property-ru)
+### [Synchronizing GDL Parameters and Properties](https://github.com/kuvbur/AddOn_SomeStuff/wiki/GDLParameter2Property-en)
 
 - Copy a GDL parameter **to a property**: `Sync_from{PARAMETER_NAME}`
 - Copy a property **to a GDL parameter**: `Sync_to{PARAMETER_NAME}`
 - Copy one property to another: `Sync_from{Property:GROUP/PROPERTY}`
 - Modes: **Track** (auto on change) / **Synchronize All** / **Synchronize Selected**
 
-### [Synchronization by GUID and Nested Elements](https://github.com/kuvbur/AddOn_SomeStuff/wiki/LinkPropertyByGUID-ru)
+### [Synchronization by GUID and Nested Elements](https://github.com/kuvbur/AddOn_SomeStuff/wiki/LinkPropertyByGUID-en)
 
 - Curtain Walls, Zones, and other hierarchical structures: `Sync_from_sub{...}` / `Sync_to_sub{...}`
 - Linking arbitrary elements via GUID: `Sync_from_GUID{...}`
@@ -36,7 +36,7 @@ Bidirectional data exchange between Archicad properties and GDL parameters of li
 
 ## Structures and Materials
 
-### [Construction Composition Output in Properties](https://github.com/kuvbur/AddOn_SomeStuff/wiki/Construction-Composition-ru)
+### [Construction Composition Output in Properties](https://github.com/kuvbur/AddOn_SomeStuff/wiki/Construction-Composition-en)
 
 A template string in the property description generates the textual composition of multi-layer constructions and complex profiles.
 
@@ -46,7 +46,7 @@ A template string in the property description generates the textual composition 
 - Formulas with summation across layers
 - Formatting for labels (`\CRLF`, `\TAB`, etc.)
 
-### [Create Specification Elements (Spec_rule)](https://github.com/kuvbur/AddOn_SomeStuff/wiki/Breakdown-Composites-Create-Elements-ru)
+### [Create Specification Elements (Spec_rule)](https://github.com/kuvbur/AddOn_SomeStuff/wiki/Breakdown-Composites-Create-Elements-en)
 
 Generates specification lines for composite GDL objects (lintels, reinforcement, rolled sections, materials).
 
@@ -55,7 +55,7 @@ Generates specification lines for composite GDL objects (lintels, reinforcement,
 - `Spec_rule_v3` — with ignoring elements lacking required parameters
 - Support for assemblies, reinforcement, rolled sections, and materials from the kuvbur library
 
-### [Finishing Schedule](https://github.com/kuvbur/AddOn_SomeStuff/wiki/Finishing-ru)
+### [Finishing Schedule](https://github.com/kuvbur/AddOn_SomeStuff/wiki/Finishing-en)
 
 Analyzes constructions adjacent to a zone, collects data about finishing layers. Can create finishing elements (analogous to Interior Designer) and/or record the composition into zone properties.
 
@@ -63,7 +63,7 @@ Analyzes constructions adjacent to a zone, collects data about finishing layers.
 
 ## Element Numbering
 
-### [Element Renumbering](https://github.com/kuvbur/AddOn_SomeStuff/wiki/Element-Renumbering-ru)
+### [Element Renumbering](https://github.com/kuvbur/AddOn_SomeStuff/wiki/Element-Renumbering-en)
 
 Analog of the ID Manager with position preservation in properties.
 
@@ -76,7 +76,7 @@ Analog of the ID Manager with position preservation in properties.
 
 ## Dimensions and Rounding
 
-### [Working with Dimensions](https://github.com/kuvbur/AddOn_SomeStuff/wiki/Dimension-Functions-ru)
+### [Working with Dimensions](https://github.com/kuvbur/AddOn_SomeStuff/wiki/Dimension-Functions-en)
 
 Automatic checking and processing of dimensions on the active view according to rules from the project information (`Addon_Dimensions`).
 
@@ -85,7 +85,7 @@ Automatic checking and processing of dimensions on the active view according to 
 - Hiding wall thicknesses (`DeleteWall`), resetting overridden values (`ResetText`)
 - Classic rounding (`ClassicRound`)
 
-### [Rounding Numerical Values in Properties](https://github.com/kuvbur/AddOn_SomeStuff/wiki/Rounding-Thicknesses-Properties-ru)
+### [Rounding Numerical Values in Properties](https://github.com/kuvbur/AddOn_SomeStuff/wiki/Rounding-Thicknesses-Properties-en)
 
 The rounding format is specified in the property name after a dot: `1mm`, `01mm`, `01mp`, etc.
 
@@ -93,7 +93,7 @@ The rounding format is specified in the property name after a dot: `1mm`, `01mm`
 
 ## 🗺️ Profiles and Drawings
 
-### [Build Profile by Line](https://github.com/kuvbur/AddOn_SomeStuff/wiki/Build-Profile-Line-ru)
+### [Build Profile by Line](https://github.com/kuvbur/AddOn_SomeStuff/wiki/Build-Profile-Line-en)
 
 Creates 3D section documents along a morph-line or fence for constructing utility network profiles according to GOST.
 
@@ -106,7 +106,7 @@ Creates 3D section documents along a morph-line or fence for constructing utilit
 
 ## Classification
 
-### [Automatic Element Classification](https://github.com/kuvbur/AddOn_SomeStuff/wiki/Automatic-Element-Classification-ru)
+### [Automatic Element Classification](https://github.com/kuvbur/AddOn_SomeStuff/wiki/Automatic-Element-Classification-en)
 
 - Automatic class assignment for unclassified elements: add `some_stuff_class` to the class description
 - Changing class when a property is modified: `Sync_to{Class:CLASSIFICATION_NAME}`
@@ -116,11 +116,11 @@ Creates 3D section documents along a morph-line or fence for constructing utilit
 
 ## Documentation Formatting
 
-### [Layout Changes per GOST 21.1101](https://github.com/kuvbur/AddOn_SomeStuff/wiki/Layout-Changes-ru)
+### [Layout Changes per GOST 21.1101](https://github.com/kuvbur/AddOn_SomeStuff/wiki/Layout-Changes-en)
 
 Populates stamps and revision markers on layouts in accordance with GOST R 21.101-2020. Compatible with the [kuvbur_Format per GOST](https://github.com/kuvbur/gdl_bibl) library.
 
-### [QR Code Output from Property](https://github.com/kuvbur/AddOn_SomeStuff/wiki/QR-Code-Output-ru)
+### [QR Code Output from Property](https://github.com/kuvbur/AddOn_SomeStuff/wiki/QR-Code-Output-en)
 
 Generates a string for the `macro_qrcode` macro based on a property value: `Sync_from{QRCode:Property:PROPERTY_NAME}`. Supports output in 2D and 3D scripts, labels, and IFC.
 
